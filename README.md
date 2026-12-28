@@ -2,9 +2,7 @@
 
 A Zapier integration for the [HostSherlock](https://www.hostsherlock.com) email
 verification API. It is a thin client over the public API at
-`api.emailsherlock.com`; there is no separate backend. The API host keeps its
-EmailSherlock name on purpose: it is the one host every SDK and existing key
-talks to, and renaming it is a platform change, not an integration change.
+`api.hostsherlock.com`; there is no separate backend.
 
 Built with the [Zapier Platform CLI](https://platform.zapier.com/). Jira: EM-948
 (part of EM-837).
@@ -43,6 +41,14 @@ zapier-platform push                           # upload a new version to your Za
 
 The `test/app.test.js` live cases are skipped automatically unless
 `HOSTSHERLOCK_SANDBOX_KEY` is set in `.env`.
+
+## API host
+
+The integration calls `https://api.hostsherlock.com` since version 1.0.3.
+Earlier versions call `https://api.emailsherlock.com`, the API's previous host
+name. It keeps working until a date we announce separately, so move Zaps to
+1.0.3 or later before then. Set `API_BASE_URL` to point a local run at another
+host.
 
 ## Publishing
 

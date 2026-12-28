@@ -1,7 +1,7 @@
 'use strict';
 
 // One curated result, matching the documented VerifyResultResponse shape
-// (api.emailsherlock.com, OpenAPI VerifyResultResponse). Used as the sample for
+// (api.hostsherlock.com, OpenAPI VerifyResultResponse). Used as the sample for
 // both actions so Zapier can map output fields without a live call.
 const VERIFY_SAMPLE = {
   email: 'jane@acme.com',

@@ -14,6 +14,18 @@ describe('HostSherlock Zapier app', () => {
     Object.keys(App.triggers).should.have.length(0);
   });
 
+  it('calls api.hostsherlock.com unless API_BASE_URL says otherwise (EM-5698)', () => {
+    const saved = process.env.API_BASE_URL;
+    delete process.env.API_BASE_URL;
+    delete require.cache[require.resolve('../constants')];
+    try {
+      require('../constants').BASE_URL.should.equal('https://api.hostsherlock.com');
+    } finally {
+      if (saved !== undefined) process.env.API_BASE_URL = saved;
+      delete require.cache[require.resolve('../constants')];
+    }
+  });
+
   it('attaches the API key as the X-API-Key header', () => {
     const request = App.beforeRequest[0](
       { headers: {} },

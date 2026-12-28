@@ -10,7 +10,7 @@ const { version } = require('./package.json');
 
 // HostSherlock Verify — Zapier integration (Jira EM-948, part of EM-837).
 // Two actions, no triggers. Every request is a thin call to the public API at
-// api.emailsherlock.com; auth is a single API key sent as X-API-Key.
+// api.hostsherlock.com; auth is a single API key sent as X-API-Key.
 module.exports = {
   version,
   platformVersion,

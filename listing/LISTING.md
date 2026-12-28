@@ -11,7 +11,7 @@ Copy follows `emailsherlockv2/docs/voice.md` (no em-dashes, no amplifiers).
 | Homepage URL | https://www.hostsherlock.com/api |
 | API documentation URL | https://www.hostsherlock.com/api/docs |
 | Category | Email · Developer Tools |
-| Role | Owner of the API (we run `api.emailsherlock.com`) |
+| Role | Owner of the API (we run `api.hostsherlock.com`) |
 | Audience | Public |
 
 ## Description (one sentence, ≤ 140 characters)
